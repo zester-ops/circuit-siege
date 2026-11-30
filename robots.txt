@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zester-ops.github.io/circuit-siege/sitemap.xml

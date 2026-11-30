@@ -6,10 +6,13 @@ A tower defense game. Defend the processor core across 50 cycles of ever-tougher
 
 Free. No ads. No accounts. No internet needed. Your progress is saved on your own device.
 
-## Play
+## Play Circuit Siege
 
-- **In your browser:** open the game at the GitHub Pages link for this repository.
-- **On Android:** download [circuit-siege.apk](download/circuit-siege.apk) and open it on your phone. Your phone may ask you to allow installing apps from this source.
+- **Play in your browser:** [https://zester-ops.github.io/circuit-siege/](https://zester-ops.github.io/circuit-siege/)
+- **Download for Android:** [circuit-siege.apk](https://github.com/zester-ops/circuit-siege/releases/latest/download/circuit-siege.apk)
+- **Download the web package:** [circuit-siege-github.zip](https://github.com/zester-ops/circuit-siege/releases/latest/download/circuit-siege-github.zip)
+
+On Android, open the APK and allow installation from unknown sources if your phone asks. No account or internet connection is needed after installation.
 
 ## Beat this if you can
 
